@@ -55,3 +55,9 @@ The application displays:
 Internship
 
 CODTECH IT SOLUTIONS
+
+
+Output:
+
+<img width="1080" height="780" alt="IMG_20261223_020615" src="https://github.com/user-attachments/assets/c8c2d7b6-52df-4a26-9eac-7d2d0b8aa329" />
+<img width="1080" height="776" alt="IMG_20261223_020633" src="https://github.com/user-attachments/assets/758f509e-0137-4e0a-9124-087360ab17b7" />
